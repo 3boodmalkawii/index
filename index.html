@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>163409 - Abdullah Malkawi</title>
+</head>
+<body>
+
+    <nav id="home">
+        <a href="#home">Home</a> | 
+        <a href="#contact">Contact Me</a>
+    </nav>
+
+    <hr>
+
+    <header>
+        <h1>Abdullah Malkawi</h1>
+        <p><strong>Major:</strong> Cybersecurity</p>
+        <p><strong>Academic Level:</strong> Fourth Year</p>
+        <p><strong>University:</strong> Jordan University of Science and Technology (JUST)</p>
+    </header>
+
+    <section>
+        <h3>Professional Photo</h3>
+        <img src="sd.jpg" alt="Abdullah Malkawi" width="250" style="border: 1px solid #000; padding: 5px;">
+    </section>
+
+    <section>
+        <h3>Key Soft Skills</h3>
+        <ul>
+            <li>Teamwork</li>
+            <li>Analytical Thinking</li>
+            <li>Problem-solving</li>
+            <li>Communication</li>
+            <li>Adaptability</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Cybersecurity Tools & Frameworks</h3>
+        <table border="1">
+            <tr>
+                <th>Technology</th>
+                <th>Official Website</th>
+            </tr>
+            <tr>
+                <td>Python</td>
+                <td><a href="https://www.python.org" target="_blank">python.org</a></td>
+            </tr>
+            <tr>
+                <td>Wireshark</td>
+                <td><a href="https://www.wireshark.org" target="_blank">wireshark.org</a></td>
+            </tr>
+            <tr>
+                <td>Nmap</td>
+                <td><a href="https://nmap.org" target="_blank">nmap.org</a></td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h3>Where Do I See Myself in 4 Years?</h3>
+        <p>
+            In four years, I envision myself as a highly skilled professional within the cybersecurity industry, with a primary focus on penetration testing and digital forensics. I aim to actively contribute to the protection of critical network infrastructures and the mitigation of advanced cyber threats. My goal is to stay current with the rapidly evolving security landscape by obtaining professional certifications and gaining hands-on experience in cloud security. Additionally, I plan to pursue postgraduate studies to further refine my technical expertise and research capabilities. Ultimately, I strive to become a trusted expert dedicated to securing digital assets and information systems.
+        </p>
+    </section>
+
+    <p>Direct Contact: <a href="mailto:akmalkawi22@cit.just.edu.jo">akmalkawi22@cit.just.edu.jo</a></p>
+
+    <br><br>
+    <hr>
+    <br><br>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="portfolioForm">
+            <p>
+                <label for="fname">Full Name:</label><br>
+                <input type="text" id="fname" name="fname">
+            </p>
+            <p>
+                <label for="femail">Email Address:</label><br>
+                <input type="email" id="femail" name="femail">
+            </p>
+            <p>
+                <label for="fcountry">Country:</label><br>
+                <input type="text" id="fcountry" name="fcountry">
+            </p>
+            <p>
+                <label for="fcomments">Comments:</label><br>
+                <textarea id="fcomments" name="fcomments" rows="5" cols="40"></textarea>
+            </p>
+            <p>
+                <button type="button" onclick="validateForm()">Submit</button>
+            </p>
+        </form>
+    </section>
+
+    <script>
+        function validateForm() {
+            var name = document.getElementById('fname').value;
+            var email = document.getElementById('femail').value;
+            var country = document.getElementById('fcountry').value;
+            var comments = document.getElementById('fcomments').value;
+
+            if (name == "" || email == "" || country == "" || comments == "") {
+                alert("Error: All fields must be filled in before submission.");
+            } else {
+                alert("Form submitted successfully! Thank you, " + name + ".");
+            }
+        }
+    </script>
+
+</body>
+</html>
